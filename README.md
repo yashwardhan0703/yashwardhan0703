@@ -78,11 +78,8 @@ For live requests, Nginx terminates HTTPS and forwards traffic to the active con
 
 For DevOps, cloud infrastructure or deployment automation projects, [message me on LinkedIn](https://www.linkedin.com/in/yashwardhan-shakya-827578183/).
 
-<details>
-<summary>GitHub activity</summary>
+## 📊 GitHub Activity
 
-![Public contribution activity for yashwardhan0703](https://github-readme-activity-graph.vercel.app/graph?username=yashwardhan0703&theme=tokyo-night&hide_border=true&radius=8)
-
-</details>
+[![GitHub Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=yashwardhan0703&theme=github-compact&hide_border=true&area=true)](https://github.com/yashwardhan0703)
 
 <img width="100%" alt="" src="https://capsule-render.vercel.app/api?type=waving&color=0:00d9ff,50:0369a1,100:0f172a&height=85&section=footer" />
