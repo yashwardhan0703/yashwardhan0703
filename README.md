@@ -1,278 +1,82 @@
-<div align="center">
+<p align="center">
+  <img width="100%" alt="" src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:0369a1,100:00d9ff&height=130&section=header&text=Cloud%20Infrastructure%20%7C%20Automation&fontSize=28&fontColor=ffffff&animation=fadeIn&fontAlignY=36" />
+</p>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:0369a1,100:00d9ff&height=180&section=header&text=Yashwardhan%20Shakya&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=DevOps%20Engineer%20%7C%20Cloud%20%7C%20Automation%20%7C%20Infrastructure&descAlignY=58&descSize=18" width="100%"/>
+# Yashwardhan Shakya | DevOps Engineer
 
-</div>
+**ACORE IT HUB Pvt. Ltd. · Indore, India**
 
-<h1 align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=28&duration=2800&pause=1800&color=00D9FF&center=true&vCenter=true&width=900&lines=DevOps+Engineer;Cloud+%26+Infrastructure+Engineer;CI%2FCD+%26+Automation;Docker+%7C+Kubernetes+%7C+AWS;Building+Reliable+Production+Systems" alt="Typing SVG" />
-</h1>
+I manage production deployments on AWS and Linux VPS environments. My work covers the path from a GitHub commit to a running service, including Docker image builds, Nginx routing, monitoring and database recovery.
 
 <p align="center">
-  <a href="https://github.com/yashwardhan0007">
-    <img src="https://img.shields.io/badge/GitHub-yashwardhan0007-181717?style=for-the-badge&logo=github&logoColor=white" />
-  </a>
-  <a href="https://www.linkedin.com/">
-    <img src="https://img.shields.io/badge/LinkedIn-Profile-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
-  </a>
+  <img width="100%" alt="AWS, Docker, Kubernetes and CI/CD" src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=2600&pause=1500&color=00B4D8&center=true&vCenter=true&width=650&lines=AWS+%7C+Docker+%7C+Kubernetes;CI%2FCD+with+GitHub+Actions;Linux+%7C+Nginx+%7C+Terraform" />
 </p>
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=yashwardhan0007&color=00D9FF&style=flat-square&label=PROFILE+VIEWS" />
+  <a href="https://www.linkedin.com/in/yashwardhan-shakya-827578183/"><img alt="Connect on LinkedIn" src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge" /></a>
+  <a href="https://github.com/yashwardhan0703?tab=repositories"><img alt="Browse my repositories" src="https://img.shields.io/badge/GitHub-Repositories-181717?style=for-the-badge&logo=github" /></a>
 </p>
 
----
+## 🚀 Selected production work
 
-## 👨‍💻 About Me
+| Area | What I delivered |
+|---|---|
+| Microservices | Deployed 11 services on a Linux VPS using Docker Compose, with shared MongoDB and NATS JetStream. |
+| Blue-green deployments | Ran two application versions on separate local ports and switched traffic through an Nginx upstream. |
+| CI/CD | Built and tagged Docker images in GitHub Actions, published them to Docker Hub and deployed them over SSH. |
+| Database recovery | Tested a MongoDB backup by restoring over 450,000 documents with zero failed documents in the test run. |
+| Cloud storage | Restored 1,512 objects to Amazon S3 and verified the upload against the backup. |
+| Server administration | Configured SSH key authentication, restricted published database ports to localhost and managed HTTPS with Certbot. |
 
-I'm a **DevOps Engineer** focused on building, deploying, and maintaining reliable production infrastructure.
+## 🔄 How I deploy a containerized API
 
-- ☁️ Working with **AWS, Linux & Cloud Infrastructure**
-- 🐳 Building and managing **Dockerized production environments**
-- 🔄 Designing **CI/CD pipelines with GitHub Actions**
-- ☸️ Working with **Kubernetes & container orchestration**
-- 🏗️ Automating infrastructure using **Terraform & Bash**
-- 🌐 Configuring **Nginx, Reverse Proxy & SSL/TLS**
-- 📡 Working with **event-driven systems using NATS JetStream**
-- 🗄️ Managing **MongoDB, PostgreSQL & Redis**
-- 🔐 Handling production configuration, networking and deployment issues
-- 🚀 Focused on **automation, reliability, scalability and observability**
-
-> **"Automate what can be automated. Monitor what matters. Build infrastructure that scales."**
-
----
-
-## 🛠️ DevOps & Cloud Stack
-
-### ☁️ Cloud & Infrastructure
-
-<p>
-  <img src="https://img.shields.io/badge/AWS-FF9900?style=for-the-badge&logo=amazonaws&logoColor=white" />
-  <img src="https://img.shields.io/badge/EC2-FF9900?style=for-the-badge&logo=amazonec2&logoColor=white" />
-  <img src="https://img.shields.io/badge/S3-569A31?style=for-the-badge&logo=amazons3&logoColor=white" />
-  <img src="https://img.shields.io/badge/AWS_EKS-FF9900?style=for-the-badge&logo=amazoneks&logoColor=white" />
-  <img src="https://img.shields.io/badge/CloudFront-FF9900?style=for-the-badge&logo=amazonaws&logoColor=white" />
-  <img src="https://img.shields.io/badge/Hostinger-673DE6?style=for-the-badge&logo=hostinger&logoColor=white" />
-</p>
-
-### 🐳 Containers & Orchestration
-
-<p>
-  <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" />
-  <img src="https://img.shields.io/badge/Docker_Compose-2496ED?style=for-the-badge&logo=docker&logoColor=white" />
-  <img src="https://img.shields.io/badge/Kubernetes-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white" />
-  <img src="https://img.shields.io/badge/Minikube-2C2C2C?style=for-the-badge&logo=kubernetes&logoColor=white" />
-</p>
-
-### 🔄 CI/CD & Automation
-
-<p>
-  <img src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white" />
-  <img src="https://img.shields.io/badge/CI%2FCD-000000?style=for-the-badge&logo=githubactions&logoColor=white" />
-  <img src="https://img.shields.io/badge/Terraform-844FBA?style=for-the-badge&logo=terraform&logoColor=white" />
-  <img src="https://img.shields.io/badge/Bash-121011?style=for-the-badge&logo=gnubash&logoColor=white" />
-  <img src="https://img.shields.io/badge/Ansible-EE0000?style=for-the-badge&logo=ansible&logoColor=white" />
-</p>
-
-### 🌐 Networking & Web Infrastructure
-
-<p>
-  <img src="https://img.shields.io/badge/Nginx-009639?style=for-the-badge&logo=nginx&logoColor=white" />
-  <img src="https://img.shields.io/badge/SSL%2FTLS-00599C?style=for-the-badge&logo=letsencrypt&logoColor=white" />
-  <img src="https://img.shields.io/badge/Reverse_Proxy-0F172A?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/DNS-1677FF?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/Networking-0F172A?style=for-the-badge&logo=cisco&logoColor=white" />
-</p>
-
-### 🗄️ Databases & Messaging
-
-<p>
-  <img src="https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white" />
-  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" />
-  <img src="https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white" />
-  <img src="https://img.shields.io/badge/NATS-27AAE1?style=for-the-badge&logo=nats.io&logoColor=white" />
-</p>
-
-### 🐧 OS & Development Tools
-
-<p>
-  <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" />
-  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" />
-  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
-  <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=node.js&logoColor=white" />
-</p>
-
----
-
-## 🚀 What I Work On
-
-```text
-┌─────────────────────────────────────────────────────────────┐
-│                    DEVOPS WORKFLOW                          │
-├─────────────────────────────────────────────────────────────┤
-│                                                             │
-│  Code → Git → CI → Docker → Registry → CD → Server        │
-│                                      ↓                      │
-│                              Nginx / SSL / DNS              │
-│                                      ↓                      │
-│                         Production Services                 │
-│                                      ↓                      │
-│                    Logs / Monitoring / Backup               │
-│                                                             │
-└─────────────────────────────────────────────────────────────┘
-```
-
-### 🔧 Infrastructure
-
-- AWS EC2 infrastructure
-- Linux server administration
-- Dockerized application environments
-- Production server configuration
-- Nginx reverse proxy
-- SSL/TLS with Certbot
-- DNS and domain configuration
-- Server resource and disk management
-
-### 🚀 CI/CD
-
-- GitHub Actions
-- Automated Docker image builds
-- Docker Hub image publishing
-- SSH-based deployments
-- Environment-based deployments
-- Automated application restarts
-- Production deployment troubleshooting
-
-### ☸️ Containers & Kubernetes
-
-- Docker
-- Docker Compose
-- Kubernetes fundamentals
-- Minikube
-- Container networking
-- Volumes and persistent storage
-- Container health and restart policies
-- Multi-service application deployments
-
-### 🏗️ Infrastructure as Code
-
-- Terraform
-- Bash automation
-- Ansible
-- Automated server provisioning
-- Reproducible infrastructure
-
----
-
-## 📦 Featured DevOps Projects
-
-| Project | What I Worked On | Technologies |
-|---|---|---|
-| 🚀 **Production CI/CD** | Automated build, push & deployment pipeline | GitHub Actions • Docker • Docker Hub • SSH |
-| ☁️ **AWS Infrastructure** | Cloud servers, storage & production deployments | AWS • EC2 • S3 • EBS |
-| 🐳 **Microservices Platform** | Multi-container application infrastructure | Docker • Compose • Nginx • NATS |
-| 🌐 **Reverse Proxy Infrastructure** | Domain routing and SSL automation | Nginx • Certbot • DNS |
-| 🗄️ **Database Backup System** | Automated database backups and cloud storage | MongoDB • Bash • S3 |
-| ☸️ **Kubernetes Lab** | Container orchestration and deployments | Kubernetes • Minikube • Docker |
-
----
-
-## 🔄 CI/CD Pipeline
+This example separates the release process from the path a live request takes.
 
 ```mermaid
-flowchart LR
-    A[👨‍💻 Developer] --> B[GitHub]
-    B --> C[GitHub Actions]
-    C --> D[Build & Test]
-    D --> E[Docker Build]
-    E --> F[Docker Hub]
-    F --> G[Production Server]
-    G --> H[Nginx]
-    H --> I[🚀 Live Application]
+flowchart TD
+    A[GitHub push] --> B[GitHub Actions builds and tags image]
+    B --> C[Publish to Docker Hub]
+    C --> D[Pull image on Linux server]
+    D --> E[Start inactive container]
+    E --> F{Health check passes?}
+    F -->|Yes| G[Switch Nginx upstream]
+    F -->|No| H[Keep current version live and inspect logs]
 ```
 
----
+For live requests, Nginx terminates HTTPS and forwards traffic to the active container. When a release fails, I check the image tag, container logs, port mapping and upstream configuration to isolate the issue.
 
-## 🏗️ Infrastructure Philosophy
+## 🛠️ Tools I work with
 
-```yaml
-principles:
-  automation:
-    - automate_repetitive_tasks
+![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat-square)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=flat-square&logo=kubernetes&logoColor=white)
+![Terraform](https://img.shields.io/badge/Terraform-844FBA?style=flat-square&logo=terraform&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
 
-  reliability:
-    - predictable_deployments
-    - health_checks
-    - backups
+| Area | Technologies |
+|---|---|
+| Cloud | AWS EC2, S3, EBS, RDS, IAM, VPC, Route 53, CloudFront, Lambda, MediaConvert, Azure, KVM VPS |
+| Containers | Docker, Docker Compose, Kubernetes, Minikube |
+| CI/CD | GitHub Actions, Jenkins, Git, Docker Hub |
+| Infrastructure as Code | Terraform, Ansible, AWS CloudFormation |
+| Monitoring and logging | Prometheus, Grafana, CloudWatch, ELK Stack, Dozzle |
+| Networking | Nginx, DNS, reverse proxies, WebSockets, TLS, Certbot |
+| Data and messaging | MongoDB, PostgreSQL, Redis, NATS JetStream |
+| Systems and scripting | Ubuntu, Bash, Python |
 
-  security:
-    - least_privilege
-    - ssl_tls
-    - secure_secrets
+## 🧪 Labs and ongoing learning
+- **AWS** — I’m exploring workload placement and scaling with EKS, ECS and Fargate.
+- **GitOps** — I’m learning Helm chart management and application delivery with Argo CD.
 
-  scalability:
-    - containerization
-    - modular_services
-    - cloud_infrastructure
+## 🤝 Connect
 
-  observability:
-    - centralized_logs
-    - monitoring
-    - production_debugging
-```
+For DevOps, cloud infrastructure or deployment automation projects, [message me on LinkedIn](https://www.linkedin.com/in/yashwardhan-shakya-827578183/).
 
----
+<details>
+<summary>GitHub activity</summary>
 
-## 📊 GitHub Analytics
+![Public contribution activity for yashwardhan0703](https://github-readme-activity-graph.vercel.app/graph?username=yashwardhan0703&theme=tokyo-night&hide_border=true&radius=8)
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=yashwardhan0007&theme=tokyonight&hide_border=true&show_icons=true&count_private=true&line_height=27" width="48%" />
-  <img src="https://github-readme-streak-stats.herokuapp.com?user=yashwardhan0007&theme=tokyonight&hide_border=true" width="48%" />
-</p>
+</details>
 
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=yashwardhan0007&theme=tokyo-night&hide_border=true&radius=8" width="96%" />
-</p>
-
----
-
-## 🎯 Currently Learning
-
-```text
-☸️  Kubernetes
-☁️  AWS Cloud Architecture
-🏗️  Terraform & Infrastructure as Code
-🔐  DevSecOps
-📊  Monitoring & Observability
-⚡  Scalable Cloud Infrastructure
-```
-
----
-
-## 🌍 Let's Connect
-
-<p align="center">
-
-<a href="https://github.com/yashwardhan0007">
-  <img src="https://img.shields.io/badge/GitHub-yashwardhan0007-181717?style=for-the-badge&logo=github&logoColor=white" />
-</a>
-
-<a href="https://www.linkedin.com/">
-  <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
-</a>
-
-</p>
-
----
-
-<div align="center">
-
-### ⚡ Build. Automate. Deploy. Scale.
-
-**DevOps • Cloud Infrastructure • CI/CD • Docker • Kubernetes • AWS**
-
-<br/>
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00d9ff,50:0369a1,100:0f172a&height=100&section=footer" width="100%"/>
-
-</div>
+<img width="100%" alt="" src="https://capsule-render.vercel.app/api?type=waving&color=0:00d9ff,50:0369a1,100:0f172a&height=85&section=footer" />
