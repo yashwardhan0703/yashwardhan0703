@@ -64,9 +64,15 @@ For live requests, Nginx terminates HTTPS and forwards traffic to the active con
 | Data and messaging | MongoDB, PostgreSQL, Redis, NATS JetStream |
 | Systems and scripting | Ubuntu, Bash, Python |
 
-## 🧪 Labs and ongoing learning
-- **AWS** — I’m exploring workload placement and scaling with EKS, ECS and Fargate.
-- **GitOps** — I’m learning Helm chart management and application delivery with Argo CD.
+## 🎯 Current Engineering Focus
+- Kubernetes orchestration and workload management
+- AWS EKS, ECS and Fargate architecture
+- Infrastructure automation using Terraform
+- GitOps workflows with Argo CD
+- Helm chart management
+- High availability and disaster recovery
+- Cloud monitoring and observability
+- DevSecOps and container security
 
 ## 🤝 Connect
 
